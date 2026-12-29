@@ -1,6 +1,6 @@
 const typed = new Typed(".multiple-text", {
     strings: [
-        "Estudante de Analise e Desenvolvimento de Sistema",
+        "Estudante de Analise e Desenvolvimento de Sistemas",
         "Mestre de rpg de mesa",
         "Programador",
         "Amante de Literatura"
