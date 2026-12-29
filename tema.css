@@ -31,11 +31,11 @@ body.light-mode .navbar {
 
 body.light-mode .navbar-brand,
 body.light-mode .navbar .nav-link {
-    color: #3d3c3c !important;
+    color: #1b1b1b !important;
 }
 
 body.light-mode .navbar .nav-link.active {
-    color: #28a745 !important;
+    color: #1b57d0 !important;
 }
 
 body.light-mode .navbar .nav-link:hover {
@@ -65,5 +65,5 @@ body.light-mode .social-media a {
 }
 
 body.light-mode .social-media a:hover {
-    color: #28a745;
+    color: #1b57d0;
 }
