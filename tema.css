@@ -1,80 +1,69 @@
-.theme-toggle{
-    border-radius: 50% !important;
+.theme-toggle {
     width: 45px;
     height: 45px;
     padding: 0;
     display: flex;
     align-items: center;
     justify-content: center;
-    border: 2px solid rgba(255, 255, 255,0.3) !important;
-    transition: all 0.3 ease;
+    border-radius: 50% !important;
+    border: 2px solid rgba(255, 255, 255, 0.3) !important;
+    transition: all 0.3s ease;
 }
 
-body.light-mode {
-    background-color: #f5f5f5 !important ;
-    color: #333 !important ; 
-    
-}
-body.light-mode h1 {
-    color: black;
-}
-/*body.light-mode a{
-    color: rgba(103, 103, 103, 0.381);
-}*/
-
-body.light-mode h3{
-    color: black;
-}
-
-body.light-mode home-content h1{
-    color: wheat;
-}
-
-body.light-mode nav{
-    background-color: #f5f5f5 !important ;
-}
-body.light-mode nav .nav-item{
-    color: black !important ;
-}
-
-body.light-mode nav .navbar-Nav{
-    color: black !important ;
-}
-body.light-mode .navbar {
-    background-color: #ffffff !important;
-}
-body.light-mode .navbar .nav-link {
-    color: #1B1B1B !important; 
-}
-
-body.light-mode .navbar .nav-link.active {
-    color: #1B57D0 !important; 
-}
-
-body.light-mode .navbar .nav-link:hover {
-    color: #28A745 !important; 
-}
-body.light-mode .card {
-    background-color: rgb(254, 255, 203) !important ;
-}
-body.light-mode .carrousel-item h1{
-    background-color:black !important ;
-}
-body.light-mode .carousel-control-prev-icon,
-body.light-mode .carousel-control-next-icon {
-    filter: invert(1); /* deixa as setas escuras */
-}
-body.light-mode .social-media a {
-    color: black !important ;
-}
-body.light-mode .navbar-toggler i,
-body.light-mode .theme-toggle i {
-    color: #ffffff !important;
-}
-body.light-theme .navbar-toggler i {
-    color: #28a745 !important; 
-}
 .navbar-toggler i {
     transition: color 0.3s ease;
 }
 
+body.light-mode {
+    background-color: #f7f8fa;
+    color: #3d4450;
+}
+
+body.light-mode h1,
+body.light-mode h2,
+body.light-mode .home-content h3 {
+    color: #1f2937;
+}
+
+body.light-mode .navbar {
+    background-color: #ffffff !important;
+}
+
+body.light-mode .navbar-brand,
+body.light-mode .navbar .nav-link {
+    color: #3d3c3c !important;
+}
+
+body.light-mode .navbar .nav-link.active {
+    color: #28a745 !important;
+}
+
+body.light-mode .navbar .nav-link:hover {
+    color: #28a745 !important;
+}
+
+body.light-mode .navbar-toggler i {
+    color: #28a745 !important;
+}
+
+body.light-mode .theme-toggle i {
+    color: #ffffff;
+}
+
+body.light-mode .card {
+    background-color: #ffffff;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+}
+
+body.light-mode .home-img img {
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+body.light-mode .social-media a {
+    color: #1f2937;
+}
+
+body.light-mode .social-media a:hover {
+    color: #28a745;
+}

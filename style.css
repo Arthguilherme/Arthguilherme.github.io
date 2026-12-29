@@ -57,13 +57,13 @@ body {
 }
 
 .social-media a:hover {
-    color: rgba(18, 115, 241, 0.852);
+    color: #28a745;
 }
 
 .btn {
     display: inline-block;
     padding: 12px 25px;
-    background-color: rgba(18, 115, 241, 0.852);
+    background-color: #28a745;
     color: rgb(238, 255, 0);
     text-decoration: none;
     border-radius: 20px;
@@ -73,6 +73,7 @@ body {
 
 .btn:hover {
     background-color: rgba(5, 43, 93, 0.852);
+    color: rgb(238, 255, 0);
 }
 
 .home-img {
@@ -107,7 +108,7 @@ body {
     text-align: center;
     background-color: rgb(244, 244, 244);
 }
-#icones {
+#icone {
     color: green;
     font-size: 50px;
 }
@@ -174,7 +175,7 @@ body {
       margin: 0 auto;
     }
   
-    #icones {
+    #icone {
       font-size: 40px; 
     }
   
@@ -191,3 +192,39 @@ body {
       width: 90%;
       max-width: 350px;
     }
+
+    .projeto {
+    width: 24rem;
+    max-width: 100%;
+}
+.botao-codigo {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: auto;
+    padding: 10px 22px;
+    border: 2px solid #1e7e34;
+    border-radius: 20px;
+    color: #1e7e34;
+    font-weight: bold;
+    text-decoration: none;
+    transition: background-color 0.3s ease, color 0.3s ease, transform 0.2s ease;
+}
+
+.botao-codigo:hover {
+    background-color: #1e7e34;
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+.botao-codigo:focus-visible {
+    outline: 3px solid #1b57d0;
+    outline-offset: 2px;
+}
+
+.projeto .card-body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}

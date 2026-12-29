@@ -1,14 +1,14 @@
 const typed = new Typed(".multiple-text", {
     strings: [
         "Estudante de Analise e Desenvolvimento de Sistema",
-        "Player de rpg de mesa",
+        "Mestre de rpg de mesa",
         "Programador",
-        
-        
+        "Amante de Literatura"
+
     ],
-    typeSpeed:100,
-    backSpeed:100,
-    backDelay:100,
+    typeSpeed:60,
+    backSpeed:30,
+    backDelay:1500,
     loop: true,
 
 });
@@ -35,7 +35,7 @@ function loadSavedTheme() {
 
     if (savedTheme === 'light') {
         body.classList.add('light-mode');
-        themeIcon.className = 'bx bx-moom theme-icon';
+        themeIcon.className = 'bx bx-moon theme-icon';
     } else {
         body.classList.remove('light-mode');
         themeIcon.className = 'bx bx-sun theme-icon';
